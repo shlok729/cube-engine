@@ -11,3 +11,6 @@ web/.vercel/
 .env
 .env.*
 !.env.example
+# Local Claude Code instructions (kept locally, not tracked)
+/CLAUDE.md
+/.claude/
